@@ -1,0 +1,192 @@
+<div class = "comment-2">
+  <div class = "comment">
+    <div class = "vote-container">
+      <div class = "vote">
+        <button class = "upvote">
+          <img 
+          src = "images/icon-plus.svg"
+          loading ="eager"
+          decoding = "async"
+          alt = "upvote button"
+          >
+        </button>
+        <p class = "vote-count">12</p>
+        <button class = "downvote">
+          <img 
+          src = "images/icon-minus.svg"
+          loading = "eager"
+          decoding = "async"
+          alt = "downvote button"
+          >
+        </button>
+      </div>
+
+      <button class = "reply">
+        <img src = "images/icon-reply.svg" aria-hidden>
+        Reply
+      </button>
+    </div>
+
+    <div class = "comment-body">
+      <div class = "comment-head">
+        <picture>
+          <source srcset = "images/avatars/image-maxblagun.webp" type = "image/webp">
+          <source srcset = "images/avatars/image-maxblagun.png" type = "images/png">
+          <img src = "images/avatars/image-maxblagun.png">
+        </picture>
+        <p class = "username">maxblagun</p>
+        <p class = "time-of-comment">1 month ago</p>
+
+        <button class = "reply">
+          <img src = "images/icon-reply.svg" aria-hidden>
+          Reply
+        </button>
+      </div>
+
+      <div class = "comment-content">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita obcaecati hic qui totam recusandae. A similique voluptas quisquam maxime, soluta dolorum atque asperiores laboriosam placeat, officia, voluptates ipsum eius ullam?
+      </div>
+    </div>
+  </div>
+
+  <div class="replies">
+    <div class = "comment">
+      <div class = "vote-container">
+        <div class = "vote">
+          <button class = "upvote">
+            <img 
+            src = "images/icon-plus.svg"
+            loading ="eager"
+            decoding = "async"
+            alt = "upvote button"
+            >
+          </button>
+          <p class = "vote-count">12</p>
+          <button class = "downvote">
+            <img 
+            src = "images/icon-minus.svg"
+            loading = "eager"
+            decoding = "async"
+            alt = "downvote button"
+            >
+          </button>
+        </div>
+
+      <button class = "reply">
+        <img src = "images/icon-reply.svg" aria-hidden>
+        Reply
+      </button>
+    </div>
+
+      <div class = "comment-body">
+        <div class = "comment-head">
+          <picture>
+            <source srcset = "images/avatars/image-ramsesmiron.webp" type = "image/webp">
+            <source srcset = "images/avatars/image-ramsesmiron.png" type = "images/png">
+            <img src = "images/avatars/image-ramsesmiron.png">
+          </picture>
+          <p class = "username">ramsesmiron</p>
+          <p class = "time-of-comment">1 month ago</p>
+
+          <button class = "reply">
+          <img src = "images/icon-reply.svg" aria-hidden>
+          Reply
+        </button>
+        </div>
+
+        <div class = "comment-content">
+          <span class = "replying-to">@maxblagun</span> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita obcaecati hic qui totam recusandae. A similique voluptas quisquam maxime, soluta dolorum atque asperiores laboriosam placeat, officia, voluptates ipsum eius ullam?
+        </div>
+      </div>
+    </div>
+
+    <div class = "comment">
+      <div class = "vote-container">
+        <div class = "vote">
+          <button class = "upvote">
+            <img 
+            src = "images/icon-plus.svg"
+            loading ="eager"
+            decoding = "async"
+            alt = "upvote button"
+            >
+          </button>
+          <p class = "vote-count">2</p>
+          <button class = "downvote">
+            <img 
+            src = "images/icon-minus.svg"
+            loading = "eager"
+            decoding = "async"
+            alt = "downvote button"
+            >
+          </button>
+        </div>
+
+        <div class = "btns">
+          <button class = "delete">
+            <img
+            src = "images/icon-delete.svg"
+            loading = "eager"
+            decoding = "async"
+            aria-hidden = "true"
+            >
+            Delete 
+          </button>
+
+          <button class = "edit">
+            <img
+            src = "images/icon-edit.svg"
+            loading = "eager"
+            decoding = "async"
+            aria-hidden = "true"
+            >
+            Edit 
+          </button>
+        </div>
+      </div>
+
+      <div class = "comment-body">
+        <div class = "comment-head">
+          <picture>
+            <source srcset = "images/avatars/image-juliusomo.webp" type = "image/webp">
+            <source srcset = "images/avatars/image-juliusomo.png" type = "images/png">
+            <img src = "images/avatars/image-juliusomo.png">
+          </picture>
+
+          <p class = "username">
+            juliusomo
+            <span class = "user">you</span>
+          </p>
+
+          <p class = "time-of-comment">2 days ago</p>
+
+          <div class = "btns">
+          <button class = "delete">
+            <img
+            src = "images/icon-delete.svg"
+            loading = "eager"
+            decoding = "async"
+            aria-hidden = "true"
+            >
+            Delete 
+          </button>
+
+          <button class = "edit">
+            <img
+            src = "images/icon-edit.svg"
+            loading = "eager"
+            decoding = "async"
+            aria-hidden = "true"
+            >
+            Edit 
+          </button>
+        </div>
+        </div>
+
+        <div class = "comment-content">
+          <span class = "replying-to">@ramsesmiron</span> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita obcaecati hic qui totam recusandae. A similique voluptas quisquam maxime, soluta dolorum atque asperiores laboriosam placeat, officia, voluptates ipsum eius ullam?
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

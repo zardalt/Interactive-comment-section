@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <link rel = "stylesheet" href = "styles.css">
+  
+  <title>Frontend Mentor | Interactive comments section</title>
+
+</head>
+<body>
+
+  <main>
+    <div class = "comments"></div>
+    <div class = "add-comment">
+      <div class = "avatar">
+        <picture>
+          <source srcset="images/avatars/image-juliusomo.webp" type="image/webp">
+          <source srcset="images/avatars/image-juliusomo.png" type="image/png">
+          <img src = "images/avatars/image-juliusomo.png" alt = "juliusomo avatar">
+        </picture>
+      </div>
+      <div class = "input">
+        <textarea id = "add-comment-ta" autocomplete = "off" placeholder = "Add a comment..."></textarea>
+      </div>
+      <div class = "send-btn">
+        <button id = "send-btn">SEND</button>
+      </div>
+    </div>
+
+
+    <div class = "modal">
+      <div class = "body">
+        <p>Delete Comment</p>
+        <p>Are you sure you want to delete this comment. This will remove the comment and can't be undone</p>
+        <div class = "ctas">
+          <button>NO, CANCEL</button>
+          <button class = "red">YES, DELETE</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src = "build/main.js" defer type = "module"></script>
+</body>
+</html>
