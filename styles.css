@@ -242,6 +242,7 @@ img.voted {
     background-color: white;
     padding: 1.5em;
     border-radius: .6em;
+    max-width: 25em;
 
     & p:first-child {
       color: var(--gry-800);
@@ -271,6 +272,10 @@ img.voted {
       font-size: 1.1em;
       border-radius: .6em;
       padding: .7em 0;
+
+      &:hover {
+        opacity: .8;
+      }
     }
 
     & .red { background-color: var(--pnk-400); }

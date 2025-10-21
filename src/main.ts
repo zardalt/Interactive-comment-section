@@ -55,6 +55,7 @@ class Comments {
   }
   upvotedComments: number[] = JSON.parse(sessionStorage.getItem('upvote') as string) || []
   downvotedComments: number[] = JSON.parse(sessionStorage.getItem('downvote') as string) || []
+  eventFlag: boolean = false;
 
   isEditing: ChangeType<Action, 'node', HTMLButtonElement | undefined>&{prevContent: string | undefined} = {
     val: false,
@@ -478,16 +479,56 @@ class Comments {
   }
 
   delete = (id: number) => {
-    const index = this.getObjectWithMatchingId(id);
-    const first = index.index[0]!;
-    const second = index.index[1];
-    if (second) {
-      this.data.comments[+first]!.replies.splice(+second);
-    } else {
-      this.data.comments.splice(+first);
+    const deleteModal = document.querySelector('.modal') as HTMLDivElement;
+    deleteModal.style.display = "flex";
+    document.body.style.overflowY = "hidden";
+
+    const buttons = deleteModal.querySelectorAll('button');
+
+    function closeModal () {
+      deleteModal.style.display = "none";
+      document.body.style.overflowY = "auto";
     }
 
-    this.renderComment();
+    if (!this.eventFlag) {
+      const deleteHandler = () => { 
+        this.deleteEvent(id, closeModal);
+        buttons[0]?.removeEventListener('click', closeModal);
+        buttons[1]?.removeEventListener('click', deleteHandler);
+        deleteModal.removeEventListener('click', deleteModalHandler);
+      }
+
+      const deleteModalHandler = (e: Event) => {
+        e.stopPropagation();
+        if (e.target ===  deleteModal) {
+          closeModal();
+        }
+      }
+
+      buttons[0]?.addEventListener('click', closeModal);
+
+      buttons[1]?.addEventListener('click', deleteHandler)
+
+      deleteModal.addEventListener('click', deleteModalHandler)
+
+      this.eventFlag = true;
+    }
+  }
+
+  deleteEvent = (id: number, closeModal: Function) => {
+    const index = this.getObjectWithMatchingId(id);
+      const first = index.index[0]!;
+      const second = index.index[1];
+      if (second) {
+        this.data.comments[+first]!.replies.splice(+second);
+      } else {
+        this.data.comments.splice(+first);
+      }
+
+      this.renderComment();
+      closeModal();
+
+      this.eventFlag = false;
   }
 
   vote = (id: number, type: 'upvote' | 'downvote') => {
