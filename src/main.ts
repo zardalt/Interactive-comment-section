@@ -35,7 +35,7 @@ interface ReturnValue {
 }
 
 const jsonData = async(): Promise<JsonData> => {
-  return fetch('../data.json')
+  return fetch('data.json')
     .then(r => r.json())
       .then(post => post);
 }

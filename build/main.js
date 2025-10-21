@@ -1,5 +1,5 @@
 const jsonData = async () => {
-    return fetch('../data.json')
+    return fetch('data.json')
         .then(r => r.json())
         .then(post => post);
 };
